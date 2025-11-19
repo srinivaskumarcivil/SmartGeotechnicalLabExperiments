@@ -1,0 +1,604 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.makarandsystems.ai/ontologies/SmartShear_Analysis"
+         xmlns="http://www.makarandsystems.ai/ontologies/SmartShear_Analysis#"
+         xmlns:swrl="http://www.w3.org/2003/11/swrl#">
+
+<owl:Ontology rdf:about="http://www.makarandsystems.ai/ontologies/SmartShear_Analysis"/>
+
+<owl:DatatypeProperty rdf:about="#hasContainerTare_g">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasContainerWet_g">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasContainerDry_g">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasArea_mm2">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasNormalLoad_N">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasPeakShearForce_N">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasWaterContent_pct">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasArea_m2">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasNormalStress_kPa">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasShearStrength_kPa">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#TestPoint"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasCohesion_kPa">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#ShearTest"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#hasFrictionAngle_deg">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#ShearTest"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#ShearTest">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TestPoint">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#DirectShearTest_Run">
+  <rdf:type rdf:resource="#ShearTest"/>
+  <hasCohesion_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.097222222222232</hasCohesion_kPa>
+  <hasFrictionAngle_deg rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14.92785099159675</hasFrictionAngle_deg>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Test1">
+  <rdf:type rdf:resource="#TestPoint"/>
+  <hasContainerTare_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.1</hasContainerTare_g>
+  <hasContainerWet_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">98.5</hasContainerWet_g>
+  <hasContainerDry_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">85.2</hasContainerDry_g>
+  <hasArea_mm2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3600.0</hasArea_mm2>
+  <hasNormalLoad_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.0</hasNormalLoad_N>
+  <hasPeakShearForce_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55.6</hasPeakShearForce_N>
+  <hasShearStrength_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15.444444444444445</hasShearStrength_kPa>
+  <hasWaterContent_pct rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">26.54690618762475</hasWaterContent_pct>
+  <hasNormalStress_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27.77777777777778</hasNormalStress_kPa>
+  <hasArea_m2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0036</hasArea_m2>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Test2">
+  <rdf:type rdf:resource="#TestPoint"/>
+  <hasContainerTare_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.3</hasContainerTare_g>
+  <hasContainerWet_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">100.1</hasContainerWet_g>
+  <hasContainerDry_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">87.0</hasContainerDry_g>
+  <hasArea_mm2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3600.0</hasArea_mm2>
+  <hasNormalLoad_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200.0</hasNormalLoad_N>
+  <hasPeakShearForce_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">82.1</hasPeakShearForce_N>
+  <hasShearStrength_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.805555555555557</hasShearStrength_kPa>
+  <hasWaterContent_pct rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.338491295938105</hasWaterContent_pct>
+  <hasNormalStress_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">55.55555555555556</hasNormalStress_kPa>
+  <hasArea_m2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0036</hasArea_m2>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Test3">
+  <rdf:type rdf:resource="#TestPoint"/>
+  <hasContainerTare_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.5</hasContainerTare_g>
+  <hasContainerWet_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">102.2</hasContainerWet_g>
+  <hasContainerDry_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">88.7</hasContainerDry_g>
+  <hasArea_mm2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3600.0</hasArea_mm2>
+  <hasNormalLoad_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">300.0</hasNormalLoad_N>
+  <hasPeakShearForce_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">110.5</hasPeakShearForce_N>
+  <hasShearStrength_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30.694444444444443</hasShearStrength_kPa>
+  <hasWaterContent_pct rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.37593984962406</hasWaterContent_pct>
+  <hasNormalStress_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">83.33333333333333</hasNormalStress_kPa>
+  <hasArea_m2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0036</hasArea_m2>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Test4">
+  <rdf:type rdf:resource="#TestPoint"/>
+  <hasContainerTare_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35.4</hasContainerTare_g>
+  <hasContainerWet_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">97.7</hasContainerWet_g>
+  <hasContainerDry_g rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">84.9</hasContainerDry_g>
+  <hasArea_mm2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3600.0</hasArea_mm2>
+  <hasNormalLoad_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">400.0</hasNormalLoad_N>
+  <hasPeakShearForce_N rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">135.0</hasPeakShearForce_N>
+  <hasShearStrength_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">37.5</hasShearStrength_kPa>
+  <hasWaterContent_pct rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25.858585858585858</hasWaterContent_pct>
+  <hasNormalStress_kPa rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">111.11111111111111</hasNormalStress_kPa>
+  <hasArea_m2 rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0036</hasArea_m2>
+</owl:NamedIndividual>
+
+<swrl:Variable rdf:about="urn:swrl#tp"/>
+
+<swrl:Variable rdf:about="urn:swrl#w_wet"/>
+
+<swrl:Variable rdf:about="urn:swrl#w_dry"/>
+
+<swrl:Variable rdf:about="urn:swrl#w_tare"/>
+
+<swrl:Variable rdf:about="urn:swrl#w_water"/>
+
+<swrl:Variable rdf:about="urn:swrl#w_solids"/>
+
+<swrl:Variable rdf:about="urn:swrl#ratio"/>
+
+<swrl:Variable rdf:about="urn:swrl#wc"/>
+
+<swrl:Variable rdf:about="urn:swrl#area_mm2"/>
+
+<swrl:Variable rdf:about="urn:swrl#area_m2"/>
+
+<swrl:Variable rdf:about="urn:swrl#load_n"/>
+
+<swrl:Variable rdf:about="urn:swrl#stress_pa"/>
+
+<swrl:Variable rdf:about="urn:swrl#stress_kpa"/>
+
+<swrl:Variable rdf:about="urn:swrl#force_n"/>
+
+<swrl:Variable rdf:about="urn:swrl#strength_pa"/>
+
+<swrl:Variable rdf:about="urn:swrl#strength_kpa"/>
+
+<swrl:Imp>
+  <swrl:body>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:ClassAtom>
+          <swrl:classPredicate rdf:resource="#TestPoint"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+        </swrl:ClassAtom>
+      </rdf:first>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first>
+            <swrl:DatavaluedPropertyAtom>
+              <swrl:propertyPredicate rdf:resource="#hasPeakShearForce_N"/>
+              <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+              <swrl:argument2 rdf:resource="urn:swrl#force_n"/>
+            </swrl:DatavaluedPropertyAtom>
+          </rdf:first>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first>
+                <swrl:DatavaluedPropertyAtom>
+                  <swrl:propertyPredicate rdf:resource="#hasArea_m2"/>
+                  <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+                  <swrl:argument2 rdf:resource="urn:swrl#area_m2"/>
+                </swrl:DatavaluedPropertyAtom>
+              </rdf:first>
+              <rdf:rest>
+                <rdf:Description>
+                  <rdf:first>
+                    <swrl:BuiltinAtom>
+                      <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                      <swrl:arguments>
+                        <rdf:Description>
+                          <rdf:first rdf:resource="urn:swrl#strength_pa"/>
+                          <rdf:rest>
+                            <rdf:Description>
+                              <rdf:first rdf:resource="urn:swrl#force_n"/>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#area_m2"/>
+                                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </rdf:rest>
+                        </rdf:Description>
+                      </swrl:arguments>
+                    </swrl:BuiltinAtom>
+                  </rdf:first>
+                  <rdf:rest>
+                    <rdf:Description>
+                      <rdf:first>
+                        <swrl:BuiltinAtom>
+                          <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                          <swrl:arguments>
+                            <rdf:Description>
+                              <rdf:first rdf:resource="urn:swrl#strength_kpa"/>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#strength_pa"/>
+                                  <rdf:rest>
+                                    <rdf:Description>
+                                      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                      <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</rdf:first>
+                                    </rdf:Description>
+                                  </rdf:rest>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </swrl:arguments>
+                        </swrl:BuiltinAtom>
+                      </rdf:first>
+                      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                  </rdf:rest>
+                </rdf:Description>
+              </rdf:rest>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </swrl:body>
+  <swrl:head>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:DatavaluedPropertyAtom>
+          <swrl:propertyPredicate rdf:resource="#hasShearStrength_kPa"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+          <swrl:argument2 rdf:resource="urn:swrl#strength_kpa"/>
+        </swrl:DatavaluedPropertyAtom>
+      </rdf:first>
+      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    </rdf:Description>
+  </swrl:head>
+</swrl:Imp>
+
+<swrl:Imp>
+  <swrl:body>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:ClassAtom>
+          <swrl:classPredicate rdf:resource="#TestPoint"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+        </swrl:ClassAtom>
+      </rdf:first>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first>
+            <swrl:DatavaluedPropertyAtom>
+              <swrl:propertyPredicate rdf:resource="#hasNormalLoad_N"/>
+              <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+              <swrl:argument2 rdf:resource="urn:swrl#load_n"/>
+            </swrl:DatavaluedPropertyAtom>
+          </rdf:first>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first>
+                <swrl:DatavaluedPropertyAtom>
+                  <swrl:propertyPredicate rdf:resource="#hasArea_m2"/>
+                  <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+                  <swrl:argument2 rdf:resource="urn:swrl#area_m2"/>
+                </swrl:DatavaluedPropertyAtom>
+              </rdf:first>
+              <rdf:rest>
+                <rdf:Description>
+                  <rdf:first>
+                    <swrl:BuiltinAtom>
+                      <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                      <swrl:arguments>
+                        <rdf:Description>
+                          <rdf:first rdf:resource="urn:swrl#stress_pa"/>
+                          <rdf:rest>
+                            <rdf:Description>
+                              <rdf:first rdf:resource="urn:swrl#load_n"/>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#area_m2"/>
+                                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </rdf:rest>
+                        </rdf:Description>
+                      </swrl:arguments>
+                    </swrl:BuiltinAtom>
+                  </rdf:first>
+                  <rdf:rest>
+                    <rdf:Description>
+                      <rdf:first>
+                        <swrl:BuiltinAtom>
+                          <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                          <swrl:arguments>
+                            <rdf:Description>
+                              <rdf:first rdf:resource="urn:swrl#stress_kpa"/>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#stress_pa"/>
+                                  <rdf:rest>
+                                    <rdf:Description>
+                                      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                      <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</rdf:first>
+                                    </rdf:Description>
+                                  </rdf:rest>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </swrl:arguments>
+                        </swrl:BuiltinAtom>
+                      </rdf:first>
+                      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                  </rdf:rest>
+                </rdf:Description>
+              </rdf:rest>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </swrl:body>
+  <swrl:head>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:DatavaluedPropertyAtom>
+          <swrl:propertyPredicate rdf:resource="#hasNormalStress_kPa"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+          <swrl:argument2 rdf:resource="urn:swrl#stress_kpa"/>
+        </swrl:DatavaluedPropertyAtom>
+      </rdf:first>
+      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    </rdf:Description>
+  </swrl:head>
+</swrl:Imp>
+
+<swrl:Imp>
+  <swrl:body>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:ClassAtom>
+          <swrl:classPredicate rdf:resource="#TestPoint"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+        </swrl:ClassAtom>
+      </rdf:first>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first>
+            <swrl:DatavaluedPropertyAtom>
+              <swrl:propertyPredicate rdf:resource="#hasArea_mm2"/>
+              <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+              <swrl:argument2 rdf:resource="urn:swrl#area_mm2"/>
+            </swrl:DatavaluedPropertyAtom>
+          </rdf:first>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first>
+                <swrl:BuiltinAtom>
+                  <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                  <swrl:arguments>
+                    <rdf:Description>
+                      <rdf:first rdf:resource="urn:swrl#area_m2"/>
+                      <rdf:rest>
+                        <rdf:Description>
+                          <rdf:first rdf:resource="urn:swrl#area_mm2"/>
+                          <rdf:rest>
+                            <rdf:Description>
+                              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                              <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000000</rdf:first>
+                            </rdf:Description>
+                          </rdf:rest>
+                        </rdf:Description>
+                      </rdf:rest>
+                    </rdf:Description>
+                  </swrl:arguments>
+                </swrl:BuiltinAtom>
+              </rdf:first>
+              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </swrl:body>
+  <swrl:head>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:DatavaluedPropertyAtom>
+          <swrl:propertyPredicate rdf:resource="#hasArea_m2"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+          <swrl:argument2 rdf:resource="urn:swrl#area_m2"/>
+        </swrl:DatavaluedPropertyAtom>
+      </rdf:first>
+      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    </rdf:Description>
+  </swrl:head>
+</swrl:Imp>
+
+<swrl:Imp>
+  <swrl:body>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:ClassAtom>
+          <swrl:classPredicate rdf:resource="#TestPoint"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+        </swrl:ClassAtom>
+      </rdf:first>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first>
+            <swrl:DatavaluedPropertyAtom>
+              <swrl:propertyPredicate rdf:resource="#hasContainerWet_g"/>
+              <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+              <swrl:argument2 rdf:resource="urn:swrl#w_wet"/>
+            </swrl:DatavaluedPropertyAtom>
+          </rdf:first>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first>
+                <swrl:DatavaluedPropertyAtom>
+                  <swrl:propertyPredicate rdf:resource="#hasContainerDry_g"/>
+                  <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+                  <swrl:argument2 rdf:resource="urn:swrl#w_dry"/>
+                </swrl:DatavaluedPropertyAtom>
+              </rdf:first>
+              <rdf:rest>
+                <rdf:Description>
+                  <rdf:first>
+                    <swrl:DatavaluedPropertyAtom>
+                      <swrl:propertyPredicate rdf:resource="#hasContainerTare_g"/>
+                      <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+                      <swrl:argument2 rdf:resource="urn:swrl#w_tare"/>
+                    </swrl:DatavaluedPropertyAtom>
+                  </rdf:first>
+                  <rdf:rest>
+                    <rdf:Description>
+                      <rdf:first>
+                        <swrl:BuiltinAtom>
+                          <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#subtract"/>
+                          <swrl:arguments>
+                            <rdf:Description>
+                              <rdf:first rdf:resource="urn:swrl#w_water"/>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#w_wet"/>
+                                  <rdf:rest>
+                                    <rdf:Description>
+                                      <rdf:first rdf:resource="urn:swrl#w_dry"/>
+                                      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                  </rdf:rest>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </swrl:arguments>
+                        </swrl:BuiltinAtom>
+                      </rdf:first>
+                      <rdf:rest>
+                        <rdf:Description>
+                          <rdf:first>
+                            <swrl:BuiltinAtom>
+                              <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#subtract"/>
+                              <swrl:arguments>
+                                <rdf:Description>
+                                  <rdf:first rdf:resource="urn:swrl#w_solids"/>
+                                  <rdf:rest>
+                                    <rdf:Description>
+                                      <rdf:first rdf:resource="urn:swrl#w_dry"/>
+                                      <rdf:rest>
+                                        <rdf:Description>
+                                          <rdf:first rdf:resource="urn:swrl#w_tare"/>
+                                          <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                        </rdf:Description>
+                                      </rdf:rest>
+                                    </rdf:Description>
+                                  </rdf:rest>
+                                </rdf:Description>
+                              </swrl:arguments>
+                            </swrl:BuiltinAtom>
+                          </rdf:first>
+                          <rdf:rest>
+                            <rdf:Description>
+                              <rdf:first>
+                                <swrl:BuiltinAtom>
+                                  <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#divide"/>
+                                  <swrl:arguments>
+                                    <rdf:Description>
+                                      <rdf:first rdf:resource="urn:swrl#ratio"/>
+                                      <rdf:rest>
+                                        <rdf:Description>
+                                          <rdf:first rdf:resource="urn:swrl#w_water"/>
+                                          <rdf:rest>
+                                            <rdf:Description>
+                                              <rdf:first rdf:resource="urn:swrl#w_solids"/>
+                                              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                          </rdf:rest>
+                                        </rdf:Description>
+                                      </rdf:rest>
+                                    </rdf:Description>
+                                  </swrl:arguments>
+                                </swrl:BuiltinAtom>
+                              </rdf:first>
+                              <rdf:rest>
+                                <rdf:Description>
+                                  <rdf:first>
+                                    <swrl:BuiltinAtom>
+                                      <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#multiply"/>
+                                      <swrl:arguments>
+                                        <rdf:Description>
+                                          <rdf:first rdf:resource="urn:swrl#wc"/>
+                                          <rdf:rest>
+                                            <rdf:Description>
+                                              <rdf:first rdf:resource="urn:swrl#ratio"/>
+                                              <rdf:rest>
+                                                <rdf:Description>
+                                                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                  <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</rdf:first>
+                                                </rdf:Description>
+                                              </rdf:rest>
+                                            </rdf:Description>
+                                          </rdf:rest>
+                                        </rdf:Description>
+                                      </swrl:arguments>
+                                    </swrl:BuiltinAtom>
+                                  </rdf:first>
+                                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                </rdf:Description>
+                              </rdf:rest>
+                            </rdf:Description>
+                          </rdf:rest>
+                        </rdf:Description>
+                      </rdf:rest>
+                    </rdf:Description>
+                  </rdf:rest>
+                </rdf:Description>
+              </rdf:rest>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </swrl:body>
+  <swrl:head>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:DatavaluedPropertyAtom>
+          <swrl:propertyPredicate rdf:resource="#hasWaterContent_pct"/>
+          <swrl:argument1 rdf:resource="urn:swrl#tp"/>
+          <swrl:argument2 rdf:resource="urn:swrl#wc"/>
+        </swrl:DatavaluedPropertyAtom>
+      </rdf:first>
+      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    </rdf:Description>
+  </swrl:head>
+</swrl:Imp>
+
+
+</rdf:RDF>

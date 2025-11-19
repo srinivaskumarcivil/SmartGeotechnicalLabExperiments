@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://geotech.ontology/gsd#"
+     xml:base="http://geotech.ontology/gsd"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#">
+
+    <owl:Ontology rdf:about="http://geotech.ontology/gsd"/>
+
+    <owl:NamedIndividual rdf:about="#GSD_Analysis_Run">
+        <rdf:type rdf:resource="#GeotechnicalTestResult"/>
+        
+        <hasControllingStandard rdf:datatype="&xsd;string">Indian Standard Code (Simulated IS 2720 principles)</hasControllingStandard>
+        <hasConfidenceLevel rdf:datatype="&xsd;string">Fully Compliant (IS Principle)</hasConfidenceLevel>
+        
+        <!-- Derived Parameters -->
+        <hasD10Value>
+            <QuantityValue>
+                <hasUnit rdf:datatype="&xsd;string">mm</hasUnit>
+                <hasValue rdf:datatype="&xsd;float">0.0973</hasValue>
+            </QuantityValue>
+        </hasD10Value>
+
+        <hasD60Value>
+            <QuantityValue>
+                <hasUnit rdf:datatype="&xsd;string">mm</hasUnit>
+                <hasValue rdf:datatype="&xsd;float">0.6010</hasValue>
+            </QuantityValue>
+        </hasD60Value>
+
+        <hasCoefficientOfUniformity>
+            <QuantityValue>
+                <hasUnit rdf:datatype="&xsd;string">Unitless</hasUnit>
+                <hasValue rdf:datatype="&xsd;float">6.1795</hasValue>
+            </QuantityValue>
+        </hasCoefficientOfUniformity>
+
+        <hasCoefficientOfCurvature>
+            <QuantityValue>
+                <hasUnit rdf:datatype="&xsd;string">Unitless</hasUnit>
+                <hasValue rdf:datatype="&xsd;float">0.7707</hasValue>
+            </QuantityValue>
+        </hasCoefficientOfCurvature>
+
+        <hasSoilClassification rdf:datatype="&xsd;string">Poorly-Graded or Other</hasSoilClassification>
+    </owl:NamedIndividual>
+</rdf:RDF>

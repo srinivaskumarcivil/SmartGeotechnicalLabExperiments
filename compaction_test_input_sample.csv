@@ -1,0 +1,11 @@
+Change,Condition,AddedWater_g,SoilDryMass_g,ContainerEmpty_g,ContainerPlusDry_g,ContainerPlusWet_g,MouldEmptyWeight_g,MouldPlusSoil_g,MouldVolume_cc,SpecificGravity
+Dry_1,Dry,100,2500,,,,5395,7188,1044,2.85
+Dry_2,Dry,200,2500,,,,5395,7399,1044,2.85
+Dry_3,Dry,300,2500,,,,5395,7568,1044,2.85
+Dry_4,Dry,400,2500,,,,5395,7521,1044,2.85
+Dry_5,Dry,500,2500,,,,5395,7301,1044,2.85
+Wet_1,Wet,,2500,36.1,93.9,101.2,5395,7188,1044,2.85
+Wet_2,Wet,,2500,36.5,82.8,89.8,5395,7399,1044,2.85
+Wet_3,Wet,,2500,36.6,77.7,85.3,5395,7568,1044,2.85
+Wet_4,Wet,,2500,36.9,71.0,78.3,5395,7521,1044,2.85
+Wet_5,Wet,,2500,36.3,73.5,82.5,5395,7301,1044,2.85

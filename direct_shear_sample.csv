@@ -1,0 +1,5 @@
+TestID,ContainerTare_g,ContainerWet_g,ContainerDry_g,Area_mm2,NormalLoad_N,PeakShearForce_N
+Test1,35.1,98.5,85.2,3600,100,55.6
+Test2,35.3,100.1,87.0,3600,200,82.1
+Test3,35.5,102.2,88.7,3600,300,110.5
+Test4,35.4,97.7,84.9,3600,400,135.0
